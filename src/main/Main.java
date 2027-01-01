@@ -111,10 +111,34 @@ public class Main {
 		double bonus = t14.calculateBonus(e14);
 		System.out.println("Annual Bonus: "+bonus);
 		
+		System.out.println("Q21");
+		Test t15 = new Test();
+		Employee e15 = new Employee(113,"Ram",50000);
+		System.out.println(t15.isSalaryValid(e15));
+		
+		System.out.println("Q22");
+		Test t16 = new Test();
+		Employee e16 = new Employee(114,"Shyam",2000);
+		t16.temporaryRaise(e16, 5);
+		System.out.println("Salary after method call: " + e16.getSalary());
 		
 		
+		System.out.println("Q23");
+		Test t17 = new Test();
+		Employee employee1 = new Employee(1,"Ram",1000);
+		Employee employee2 = new Employee(2,"Eam",2000);
+		t17.compareByName(employee1, employee2);
 		
+		System.out.println("Q24");
+		Test t18 = new Test();
+		Employee employee3 = new Employee(3,"Manish",100000);
+		int tax =t18.getTax(employee3);
+		System.out.println("Tax Amount: "+tax);
 		
+		System.out.println("Q25");
+		Test t19 = new Test();
+		Employee employee4 = new Employee(4,"Bhumi",50000);
+		t19.welcome(employee4);
 		
 	}
 

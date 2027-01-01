@@ -180,10 +180,92 @@ public class Test {
 		return bonus;
 	}
 	
+	// Q21. Validate Employee Salary
+	// Write a method isSalaryValid(Employee e)
+	// that accepts an Employee object.
+	// Return true if the employee's salary
+	// is between 15000 and 200000 (inclusive).
+	// Otherwise, return false.
+	// Call this method from main()
+	// and print the result.
+	public boolean isSalaryValid(Employee e) {
+		if (e.getSalary() <= 200000 && e.getSalary()>=15000) {
+			return true;
+		}else {
+			return false;
+		}
+	}
 	
 	
+	// Q22. Temporary Raise
+	// Write a method temporaryRaise(Employee e, double percent)
+	// Temporarily increase the employee's salary
+	// by the given percentage.
+	// Print the updated salary.
+	// Restore the original salary before the method finishes.
+	// Call this method from main().
+	// Verify that the employee's original salary
+	// remains unchanged after the method call.
+	public void temporaryRaise(Employee e, double percent) {
+
+	    double originalSalary = e.getSalary();
+
+	    double tempSalary = originalSalary + (originalSalary * percent / 100);
+
+	    e.setSalaryd(tempSalary);
+
+	    System.out.println("Temporary Salary: " + e.getSalaryd());
+
+
+	    e.setSalary(originalSalary);
+	}
+	
+	// Q23. Compare Employees by Name
+	// Write a method compareByName(Employee e1, Employee e2)
+	// Accept two Employee objects.
+	// Compare their names alphabetically.
+	// Print which employee's name comes first alphabetically.
+	// Call this method from main().
+	public void compareByName(Employee e1, Employee e2) {
+		if(e1.getName().compareTo(e2.getName())<0) {
+			System.out.println(e1.getName()+" comes first alphabetically");
+		}else if(e1.getName().compareTo(e2.getName())>0){
+			System.out.println(e2.getName()+" comes first alphabetically");
+		}else {
+			System.out.println("Both are same");
+		}
+	}
 	
 	
+	// Q24. Calculate Employee Tax
+	// Write a method getTax(Employee e)
+	// Accept an Employee object.
+	// If employee salary is greater than 50000,
+	// calculate 10% tax.
+	// Otherwise, return 0.
+	// Return the calculated tax amount.
+	// Call this method from main()
+	// and print the tax amount.
+	public int getTax(Employee e) {
+		int tax =0;
+		if(e.getSalary()>50000) {
+			 tax = (e.getSalary()*10/100);
+			return tax;
+		}else {
+			return 0;
+		}
+	}
+	
+	
+	// Q25. Welcome Employee
+	// Write a method welcome(Employee e)
+	// Accept an Employee object.
+	// Print the following message:
+	// Welcome [name]! Your Employee ID is [id].
+	// Call this method from main().
+	public void welcome(Employee e) {
+		System.out.println("Welcome "+e.getName()+"! Your Employee ID is "+e.getId()+".");
+	}
 	
 	
 	

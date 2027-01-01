@@ -44,6 +44,10 @@ public class Employee{
 	public int getSalary() {
 		return salary;
 	}
+	
+	public double getSalaryd() {
+		return salaryd;
+	}
 
 
 	public void setSalary(int salary) {
@@ -54,6 +58,7 @@ public class Employee{
 		// TODO Auto-generated method stub
 		this.salaryd=salaryd;
 	}
+	
 	
 	
 	//Q1. Write a static void and zero param m1 method in which 
@@ -87,6 +92,12 @@ public class Employee{
 	public Employee m4() {
 		Employee obj = new Employee(3,"Rose",3000);
 		return obj;
+	}
+
+
+	
+	public void setSalaryd(double salaryd) {
+	    this.salaryd = salaryd;
 	}
 
 
