@@ -51,7 +51,65 @@ public class Main {
 		System.out.println(e3.getId()+" "+e3.getName()+" "+e3.getSalary());
 		
 		
+		System.out.println("Q11");
+		Test obj3 = new Test();
+		Employee e4 = new Employee();
+		obj3.printEmployee(e4);
 		
+		System.out.println("Q12");
+		Test obj4 = new Test();
+		Employee e5 = new Employee();
+		obj4.setEmployeeData(e5, 21, "Varsha", 100000);
+		
+		System.out.println("Q13");
+		System.out.println(obj4.isHighEarner(e5));
+		
+		
+		System.out.println("Q14");
+		Test obj5 = new Test();
+		Employee e6 = new Employee(14,"Sam",10000);
+		Employee e7 = new Employee(15,"Samual",100000);
+		Employee e8= obj5.compareSalary(e6, e7);
+		System.out.println(e8.getId()+" "+e8.getName()+" "+e8.getSalary());
+		
+		
+		System.out.println("Q15");
+		Test obj6 = new Test();
+		Employee e9 = new Employee(12,"Rosh",12000);
+		Employee e10 = obj6.getEmployeeCopy(e9);
+		System.out.println(e10.getId()+" "+e10.getName()+" "+e10.getSalary());
+
+		
+		System.out.println("Q16");
+		Test t = new Test();
+		Employee emp1 = new Employee(116,"David",1000);
+		Employee emp2 = new Employee(117,"Raj",2000);
+		t.swapSalaries(emp1, emp2);
+		
+		
+		System.out.println("Q17");
+		Test t11 = new Test();
+		Employee emp3 = new Employee(118,"Dante",1000);
+		Employee e11= t11.promoteEmployee(emp3, 5);
+		System.out.println("After Promotion:"+e11.getSalary()+" Name:"+e11.getName()+" Id:"+e11.getId());
+		
+		System.out.println("Q18");
+		Test t12 = new Test();
+		Employee e12 = new Employee(18,"Don",1000);
+		t12.changeEmployeeName(e12, "Judge Don");
+		
+		
+		System.out.println("Q19");
+		Test t13 = new Test();
+		Employee e13 = new Employee(111,"Mona",10000);
+		double result = t13.getAnnualSalary(e13);
+		System.out.println("Annual Salary: "+result);
+		
+		System.out.println("Q20");
+		Test t14 = new Test();
+		Employee e14 = new Employee(112,"Monika",5000);
+		double bonus = t14.calculateBonus(e14);
+		System.out.println("Annual Bonus: "+bonus);
 		
 		
 		

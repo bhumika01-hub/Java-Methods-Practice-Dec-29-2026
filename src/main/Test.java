@@ -8,6 +8,7 @@ public class Test {
 		return obj;
 	}
 
+
 	//Q6. Create a non-static, non-void, zero-parameter m1() method in the Test class
 	//that creates and returns an Employee object, 
 	//then call Test.m1() from Demo class's main() method using a Test object, 
@@ -55,20 +56,130 @@ public class Test {
 		return obj;
 	}	
 	
+	//Q11. Create an Employee object and print its details using a method printEmployee(Employee e).
+	public void printEmployee(Employee e) {
+		e.setId(11);
+		e.setName("Bhumi");
+		e.setSalary(2000);
+		System.out.println( e.getId()+" "+e.getName()+" "+e.getSalary());
+				
+	}
+	
+	//Q12. Write a method setEmployeeData(Employee e, int id, String name, double salary) 
+	//that sets the employee's details. Call this method from the main() method.
+	public void setEmployeeData(Employee e, int id, String name, int salary) {
+		e.setId(id);
+		e.setName(name);
+		e.setSalary(salary);
+		System.out.println(e.getId()+" "+e.getName()+" "+e.getSalary());
+	}
+	
+	//Q13: Create a method isHighEarner(Employee e) that returns true 
+	//if the employee's salary is greater than 50,000; otherwise, return false.
+	public boolean isHighEarner(Employee e) {
+		if(e.getSalary() > 50000) {
+			return true;
+		}else {
+			return false;
+		}
+	}
+	
+	//Q14: Write a method compareSalary(Employee e1, Employee e2)
+	//that returns the employee with the higher salary.
+	public Employee compareSalary(Employee e1, Employee e2) {
+		if(e1.getSalary() > e2.getSalary()) {
+			return e1;
+		}
+		else {
+			return e2;
+		}
+	}
+	
+	//Q15: Write a method getEmployeeCopy(Employee e)
+	//that returns a new Employee object with the same data (copy).
+	public Employee getEmployeeCopy(Employee e) {
+		Employee e1 = new Employee(1,"sam",1000);
+		e1.setId(e.getId());
+		e1.setName(e.getName());
+		e1.setSalary(e.getSalary());
+		
+		return e1;
+		
+	}
 
+	//Q16. Swap Salaries
+	//Write a method swapSalaries(Employee e1, Employee e2) that swaps the salaries of two Employee objects.
+	//Call this method from the main() method and verify that the salary values have been swapped.
+	public void swapSalaries(Employee e1, Employee e2) {
+		System.out.println("Before Swap:");
+		System.out.println("e1 Salary: "+e1.getSalary()+" "+"e2 Salary: "+e2.getSalary());
+		int temp = e1.getSalary();
+		e1.setSalary(e2.getSalary()); 
+		e2.setSalary(temp);
+		System.out.println("After Swap:");
+		System.out.println("e1 Salary: "+e1.getSalary()+" "+"e2 Salary: "+e2.getSalary());
+		
+	}
 
+	//Q17. Promote Employee
+	//Write a method:
+	//promoteEmployee(Employee e, double increment)
+	//The method should:
+	//1. Accept an Employee object and a salary increment.
+	//2. Increase the employee's existing salary by the given increment.
+	//3. Return the Employee object with the updated salary.
+	public Employee promoteEmployee(Employee e, double increment) {
+		Employee e1 = new Employee(e.getId(),e.getName(),e.getSalary());
+		  e1.setSalary(e.getSalary()+(e.getSalary()*increment/100));
+	
+		  return e1;
+	}
+	
+	// Q18. Change Employee Name
+	// Write a method changeEmployeeName(Employee e, String newName)
+	// that changes the employee's name inside the method.
+	// Call this method from the main() method.
+	// Verify that the employee's name has also changed
+	// outside the method by printing the employee details
+	// before and after the method call.
+	public void changeEmployeeName(Employee e, String newName) {
+		e.setName(newName);
+		System.out.println("Id:"+e.getId()+" Name:"+e.getName()+" salary:"+e.getSalary());
+	}
+	
 
-
-
-
-
-
-
-
-
-
-
-
+	// Q19. Calculate Annual Salary
+	// Write a method getAnnualSalary(Employee e)
+	// that accepts an Employee object.
+	// Calculate the employee's annual salary
+	// (monthly salary * 12).
+	// Return the calculated annual salary.
+	// Call this method from the main() method
+	// and print the returned annual salary.
+	public double getAnnualSalary(Employee e) {
+		double annual = e.getSalary()*12;
+		return annual;
+	}
+	
+	// Q20. Calculate Employee Bonus
+	// Write a method calculateBonus(Employee e)
+	// that calculates the employee's bonus.
+	// If the employee's salary is less than 40000,
+	// calculate a 10% bonus.
+	// Otherwise, calculate a 5% bonus.
+	// Return the calculated bonus amount.
+	// Call this method from the main() method
+	// and print the bonus amount.
+	public double calculateBonus(Employee e) {
+		double bonus=0;
+		if(e.getSalary()<40000) {
+			bonus = (e.getSalary()*10/100);
+		}else {
+			bonus = (e.getSalary()*5/100);
+		}
+		return bonus;
+	}
+	
 	
 	
 	

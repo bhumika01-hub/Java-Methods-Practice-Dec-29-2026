@@ -5,6 +5,7 @@ public class Employee{
 	private int id;
 	private String name;
 	private int salary;
+	private double salaryd;
 	
 	
 	public Employee(int id, String name, int salary) {
@@ -49,6 +50,11 @@ public class Employee{
 		this.salary = salary;
 	}
 	
+	public void setSalary(double salaryd) {
+		// TODO Auto-generated method stub
+		this.salaryd=salaryd;
+	}
+	
 	
 	//Q1. Write a static void and zero param m1 method in which 
 	//we will create an object of Employee class
@@ -82,6 +88,8 @@ public class Employee{
 		Employee obj = new Employee(3,"Rose",3000);
 		return obj;
 	}
+
+
 	
 	
 
